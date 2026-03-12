@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Miguel A. Cano | Medicina Regenerativa y Tratamiento del Dolor</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Inter',sans-serif;margin:0;background:#f4f7fb;color:#1a1a1a}
+header{background:linear-gradient(135deg,#0e4c73,#1f7bb6);color:white;padding:80px 20px}
+.container{max-width:1100px;margin:auto}
+h1{font-size:40px;margin-bottom:10px}
+.subtitle{font-size:18px;opacity:.9}
+.cta{margin-top:25px}
+.button{background:white;color:#0e4c73;padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:600}
+nav{background:white;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+nav .container{display:flex;justify-content:center;gap:30px;padding:15px}
+nav a{text-decoration:none;color:#333;font-weight:500}
+section{padding:70px 20px}
+section h2{text-align:center;margin-bottom:40px;font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08);transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.card h3{margin-top:0;color:#0e4c73}
+.patologias{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.patologia{background:white;padding:20px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,0.07);text-align:center}
+.metodo{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.metodo div{background:white;padding:25px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,0.07)}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:center}
+.about img{width:100%;border-radius:12px}
+.contact{background:#0e4c73;color:white;text-align:center}
+.contact p{margin:8px 0}
+footer{background:#0b3550;color:white;text-align:center;padding:20px}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<h1>Medicina Regenerativa y Tratamiento del Dolor</h1>
+<p class="subtitle">Terapias modernas para el tratamiento del dolor musculoesquelético y la regeneración de tejidos</p>
+<div class="cta">
+<a class="button" href="#contacto">Solicitar turno</a>
+</div>
+</div>
+</header>
+
+<nav>
+<div class="container">
+<a href="#tratamientos">Tratamientos</a>
+<a href="#patologias">Patologías</a>
+<a href="#metodo">Método</a>
+<a href="#doctor">El Médico</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<section id="tratamientos">
+<h2>Tratamientos</h2>
+<div class="container cards">
+
+<div class="card">
+<h3>PRP – Plasma Rico en Plaquetas</h3>
+<p>Terapia biológica obtenida de la sangre del paciente que estimula la regeneración de tejidos como tendones, ligamentos y cartílago.</p>
+</div>
+
+<div class="card">
+<h3>Ácido Hialurónico</h3>
+<p>Viscosuplementación articular utilizada para mejorar la lubricación de las articulaciones y disminuir el dolor en artrosis.</p>
+</div>
+
+<div class="card">
+<h3>Proloterapia</h3>
+<p>Tratamiento regenerativo que estimula la reparación de ligamentos y tendones debilitados.</p>
+</div>
+
+<div class="card">
+<h3>Ozono Medicinal</h3>
+<p>Terapia con propiedades antiinflamatorias y analgésicas utilizada en patologías articulares y de columna.</p>
+</div>
+
+<div class="card">
+<h3>Manejo Farmacológico del Dolor</h3>
+<p>Tratamiento médico basado en evidencia científica para el control del dolor agudo y crónico.</p>
+</div>
+
+</div>
+</section>
+
+<section id="patologias">
+<h2>Patologías Tratadas</h2>
+<div class="container patologias">
+<div class="patologia">Lesiones del manguito rotador</div>
+<div class="patologia">Artrosis de rodilla, cadera y hombro</div>
+<div class="patologia">Tendinopatías crónicas</div>
+<div class="patologia">Lesiones deportivas</div>
+<div class="patologia">Dolor lumbar y cervical</div>
+<div class="patologia">Hernias discales incipientes</div>
+</div>
+</section>
+
+<section id="metodo">
+<h2>Método de Trabajo</h2>
+<div class="container metodo">
+
+<div>
+<h3>Evaluación Clínica Personalizada</h3>
+<p>Cada paciente recibe una evaluación integral para identificar la causa del dolor y definir el tratamiento más adecuado.</p>
+</div>
+
+<div>
+<h3>Medicina Intervencionista</h3>
+<p>Procedimientos mínimamente invasivos dirigidos a las estructuras responsables del dolor.</p>
+</div>
+
+<div>
+<h3>Procedimientos Guiados por Ecografía</h3>
+<p>El uso de ecografía permite aplicar tratamientos con mayor precisión y seguridad.</p>
+</div>
+
+</div>
+</section>
+
+<section id="doctor">
+<div class="container about">
+
+<img src="https://images.unsplash.com/photo-1612349316228-5942a9b489c2" alt="doctor">
+
+<div>
+<h2>Dr. Miguel A. Cano La Morgia</h2>
+<p>Médico especialista en anestesiología y medicina del dolor.</p>
+
+<p>Experiencia en manejo del dolor crónico, procedimientos intervencionistas y terapias regenerativas guiadas por ecografía.</p>
+
+<p>Su enfoque combina medicina basada en evidencia con terapias regenerativas modernas para mejorar la calidad de vida de los pacientes.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contacto" class="contact">
+<h2>Contacto</h2>
+<p><strong>Teléfono / WhatsApp</strong>: 3512741329</p>
+<p><strong>Email</strong>: canomig@gmail.com</p>
+<br>
+<a class="button" href="https://wa.me/543512741329">Enviar WhatsApp</a>
+</section>
+
+<footer>
+<p>© 2026 Medicina Regenerativa y Tratamiento del Dolor</p>
+</footer>
+
+</body>
+</html>
